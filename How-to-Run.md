@@ -39,8 +39,11 @@ DB_DATABASE= (nome da database criada)
 DB_USERNAME= (usuário do mysql)
 DB_PASSWORD= (senha) //por isso não subimos o .env no git!!
 ```
+Depois disso abra um console na raiz do projeto e gere a chave do Laravel com o comando: 
 
-Depois disso abra um console na raiz do projeto e use o comando para subir o web server:
+`php artisan key:generate` 
+
+Use o comando para subir o web server:
 
 `php artisan serve`
 
