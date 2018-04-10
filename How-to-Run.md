@@ -1,12 +1,11 @@
 ### O que precisa?
 ***
 
-* PHP 7;
-* Composer;
-* Artisan;
-* MySql;
-* Node;
-* Yarn;
+* PHP 7 - [download](http://php.net/downloads.php);
+* Composer - [download](https://getcomposer.org/download/);
+* MySql - [download](https://dev.mysql.com/downloads/mysql/);
+* Node - [download](https://nodejs.org/en/download/);
+* Yarn - [download](https://yarnpkg.com/pt-BR/docs/install);
 
 ### Instruções:
 ***
