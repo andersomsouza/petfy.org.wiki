@@ -43,6 +43,13 @@ Depois disso abra um console na raiz do projeto e gere a chave do Laravel com o 
 
 `php artisan key:generate` 
 
+Migre as tabelas para base de dados: 
+
+```
+php artisan db:seed
+php artisan migrate
+```
+
 Use o comando para subir o web server:
 
 `php artisan serve`
